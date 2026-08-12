@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <title>Ficha Anime</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="card">
+            <h1>Ficha Anime</h1>
+            <img id="imagem" src="Goku.png">
+            <h2 id="nome"></h2>
+            <button onclick="trocarPersonagem()">
+                Trocar Personagem
+            </button>
+            <button onclick="mostrarInfo()">
+                Mostrar Informações
+            </button>
+            <div id="info">
+                <h3>Poder</h3>
+                <div class="barra">
+                    <div id="poder" class="valor"></div>
+                </div>
+                <h3>Velocidade</h3>
+                <div class="barra">
+                    <div id="velocidade" class="valor"></div>
+                </div>
+                <h3>Resistência</h3>
+                <div class="barra">
+                    <div id="resistencia" class="valor"></div>
+                </div>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
